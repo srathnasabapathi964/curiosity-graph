@@ -1,0 +1,3 @@
+Project: curiosity graph
+Done: Python installed, folder made, VS Code installed
+Next: install libraries (pip install networkx sentence-transformers)
